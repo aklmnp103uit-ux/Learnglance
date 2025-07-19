@@ -44406,5 +44406,2599 @@
                 }
             ]
         }
+    },
+    {
+        "original": {
+            "nodes": [
+                {
+                    "id": 0,
+                    "label": "Algorithm",
+                    "group": "main",
+                    "x": 0,
+                    "y": 0
+                },
+                {
+                    "id": 1,
+                    "label": "A method",
+                    "group": "primary",
+                    "x": 250.0,
+                    "y": 0.0
+                },
+                {
+                    "id": 2,
+                    "label": "A greedy algorithm is a\nmethod used in computer\nscience to solve\noptimization problems by\nmaking a sequence of\nchoices, each of which\nlooks best at the moment.",
+                    "group": "description",
+                    "x": 450.0,
+                    "y": 0.0
+                },
+                {
+                    "id": 3,
+                    "label": "The working",
+                    "group": "primary",
+                    "x": 125.00000000000003,
+                    "y": 216.50635094610965
+                },
+                {
+                    "id": 4,
+                    "label": "The working of a greedy\nalgorithm involves\nstarting from an initial\nstate, making the locally\noptimal choice at each\nstep, and continuing this\nprocess until the\nsolution is complete.",
+                    "group": "description",
+                    "x": 225.00000000000006,
+                    "y": 389.71143170299734
+                },
+                {
+                    "id": 5,
+                    "label": "The solution",
+                    "group": "primary",
+                    "x": -124.99999999999994,
+                    "y": 216.50635094610968
+                },
+                {
+                    "id": 6,
+                    "label": "If the problem does not\nmeet the required\nconditions of the greedy\nchoice property and\noptimal substructure, the\nsolution may be incorrect\nor suboptimal.",
+                    "group": "description",
+                    "x": -224.9999999999999,
+                    "y": 389.7114317029974
+                },
+                {
+                    "id": 7,
+                    "label": "Activity selection",
+                    "group": "primary",
+                    "x": -250.0,
+                    "y": 3.061616997868383e-14
+                },
+                {
+                    "id": 8,
+                    "label": "Some common applications\ninclude the fractional\nknapsack problem,\nactivity selection,\nHuffman coding,\nDijkstra\u2019s shortest path\nalgorithm, and algorithms\nfor finding minimum\nspanning trees like\nPrim\u2019s and Kruskal\u2019s.",
+                    "group": "description",
+                    "x": -450.0,
+                    "y": 5.510910596163089e-14
+                },
+                {
+                    "id": 9,
+                    "label": "Which",
+                    "group": "primary",
+                    "x": -125.00000000000011,
+                    "y": -216.50635094610962
+                },
+                {
+                    "id": 10,
+                    "label": "It does not revise\nprevious decisions, which\nmakes it faster and\nsimpler to implement.",
+                    "group": "description",
+                    "x": -225.0000000000002,
+                    "y": -389.71143170299734
+                },
+                {
+                    "id": 11,
+                    "label": "The option",
+                    "group": "primary",
+                    "x": 124.99999999999983,
+                    "y": -216.50635094610976
+                },
+                {
+                    "id": 12,
+                    "label": "The core idea is to\nchoose the option that\ngives the most immediate\nbenefit without worrying\nabout future\nconsequences.",
+                    "group": "description",
+                    "x": 224.9999999999997,
+                    "y": -389.7114317029976
+                }
+            ],
+            "edges": [
+                {
+                    "from": 0,
+                    "to": 1
+                },
+                {
+                    "from": 1,
+                    "to": 2
+                },
+                {
+                    "from": 0,
+                    "to": 3
+                },
+                {
+                    "from": 3,
+                    "to": 4
+                },
+                {
+                    "from": 0,
+                    "to": 5
+                },
+                {
+                    "from": 5,
+                    "to": 6
+                },
+                {
+                    "from": 0,
+                    "to": 7
+                },
+                {
+                    "from": 7,
+                    "to": 8
+                },
+                {
+                    "from": 0,
+                    "to": 9
+                },
+                {
+                    "from": 9,
+                    "to": 10
+                },
+                {
+                    "from": 0,
+                    "to": 11
+                },
+                {
+                    "from": 11,
+                    "to": 12
+                }
+            ]
+        },
+        "edited": {
+            "nodes": [
+                {
+                    "id": 0,
+                    "label": "Algorithm",
+                    "group": "main",
+                    "x": 0,
+                    "y": 0
+                },
+                {
+                    "id": 1,
+                    "label": "A method",
+                    "group": "primary",
+                    "x": 250,
+                    "y": 0
+                },
+                {
+                    "id": 2,
+                    "label": "A greedy algorithm is a\nmethod used in computer\nscience to solve\noptimization problems by\nmaking a sequence of\nchoices, each of which\nlooks best at the moment.",
+                    "group": "description",
+                    "x": 450,
+                    "y": 0
+                },
+                {
+                    "id": 3,
+                    "label": "The working",
+                    "group": "primary",
+                    "x": 125,
+                    "y": 216
+                },
+                {
+                    "id": 4,
+                    "label": "The working of a greedy\nalgorithm involves\nstarting from an initial\nstate, making the locally\noptimal choice at each\nstep, and continuing this\nprocess until the\nsolution is complete.",
+                    "group": "description",
+                    "x": 225,
+                    "y": 389
+                },
+                {
+                    "id": 5,
+                    "label": "The solution",
+                    "group": "primary",
+                    "x": -124,
+                    "y": 216
+                },
+                {
+                    "id": 6,
+                    "label": "If the problem does not\nmeet the required\nconditions of the greedy\nchoice property and\noptimal substructure, the\nsolution may be incorrect\nor suboptimal.",
+                    "group": "description",
+                    "x": -224,
+                    "y": 389
+                },
+                {
+                    "id": 7,
+                    "label": "Activity selection",
+                    "group": "primary",
+                    "x": -250,
+                    "y": 3
+                },
+                {
+                    "id": 8,
+                    "label": "Some common applications\ninclude the fractional\nknapsack problem,\nactivity selection,\nHuffman coding,\nDijkstra\u2019s shortest path\nalgorithm, and algorithms\nfor finding minimum\nspanning trees like\nPrim\u2019s and Kruskal\u2019s.",
+                    "group": "description",
+                    "x": -450,
+                    "y": 5
+                },
+                {
+                    "id": 9,
+                    "label": "Which",
+                    "group": "primary",
+                    "x": -125,
+                    "y": -216
+                },
+                {
+                    "id": 10,
+                    "label": "It does not revise\nprevious decisions, which\nmakes it faster and\nsimpler to implement.",
+                    "group": "description",
+                    "x": -225,
+                    "y": -389
+                },
+                {
+                    "id": 11,
+                    "label": "The option",
+                    "group": "primary",
+                    "x": 124,
+                    "y": -216
+                },
+                {
+                    "id": 12,
+                    "label": "The core idea is to\nchoose the option that\ngives the most immediate\nbenefit without worrying\nabout future\nconsequences.",
+                    "group": "description",
+                    "x": 224,
+                    "y": -389
+                }
+            ],
+            "edges": [
+                {
+                    "from": 0,
+                    "to": 1
+                },
+                {
+                    "from": 1,
+                    "to": 2
+                },
+                {
+                    "from": 0,
+                    "to": 3
+                },
+                {
+                    "from": 3,
+                    "to": 4
+                },
+                {
+                    "from": 0,
+                    "to": 5
+                },
+                {
+                    "from": 5,
+                    "to": 6
+                },
+                {
+                    "from": 0,
+                    "to": 7
+                },
+                {
+                    "from": 7,
+                    "to": 8
+                },
+                {
+                    "from": 0,
+                    "to": 9
+                },
+                {
+                    "from": 9,
+                    "to": 10
+                },
+                {
+                    "from": 0,
+                    "to": 11
+                },
+                {
+                    "from": 11,
+                    "to": 12
+                }
+            ]
+        }
+    },
+    {
+        "original": {
+            "nodes": [
+                {
+                    "id": 0,
+                    "label": "Algorithm",
+                    "group": "main",
+                    "x": 0,
+                    "y": 0
+                },
+                {
+                    "id": 1,
+                    "label": "A method",
+                    "group": "primary",
+                    "x": 250.0,
+                    "y": 0.0
+                },
+                {
+                    "id": 2,
+                    "label": "A greedy algorithm is a\nmethod used in computer\nscience to solve\noptimization problems by\nmaking a sequence of\nchoices, each of which\nlooks best at the moment.",
+                    "group": "description",
+                    "x": 450.0,
+                    "y": 0.0
+                },
+                {
+                    "id": 3,
+                    "label": "The working",
+                    "group": "primary",
+                    "x": 125.00000000000003,
+                    "y": 216.50635094610965
+                },
+                {
+                    "id": 4,
+                    "label": "The working of a greedy\nalgorithm involves\nstarting from an initial\nstate, making the locally\noptimal choice at each\nstep, and continuing this\nprocess until the\nsolution is complete.",
+                    "group": "description",
+                    "x": 225.00000000000006,
+                    "y": 389.71143170299734
+                },
+                {
+                    "id": 5,
+                    "label": "The solution",
+                    "group": "primary",
+                    "x": -124.99999999999994,
+                    "y": 216.50635094610968
+                },
+                {
+                    "id": 6,
+                    "label": "If the problem does not\nmeet the required\nconditions of the greedy\nchoice property and\noptimal substructure, the\nsolution may be incorrect\nor suboptimal.",
+                    "group": "description",
+                    "x": -224.9999999999999,
+                    "y": 389.7114317029974
+                },
+                {
+                    "id": 7,
+                    "label": "Activity selection",
+                    "group": "primary",
+                    "x": -250.0,
+                    "y": 3.061616997868383e-14
+                },
+                {
+                    "id": 8,
+                    "label": "Some common applications\ninclude the fractional\nknapsack problem,\nactivity selection,\nHuffman coding,\nDijkstra\u2019s shortest path\nalgorithm, and algorithms\nfor finding minimum\nspanning trees like\nPrim\u2019s and Kruskal\u2019s.",
+                    "group": "description",
+                    "x": -450.0,
+                    "y": 5.510910596163089e-14
+                },
+                {
+                    "id": 9,
+                    "label": "Which",
+                    "group": "primary",
+                    "x": -125.00000000000011,
+                    "y": -216.50635094610962
+                },
+                {
+                    "id": 10,
+                    "label": "It does not revise\nprevious decisions, which\nmakes it faster and\nsimpler to implement.",
+                    "group": "description",
+                    "x": -225.0000000000002,
+                    "y": -389.71143170299734
+                },
+                {
+                    "id": 11,
+                    "label": "The option",
+                    "group": "primary",
+                    "x": 124.99999999999983,
+                    "y": -216.50635094610976
+                },
+                {
+                    "id": 12,
+                    "label": "The core idea is to\nchoose the option that\ngives the most immediate\nbenefit without worrying\nabout future\nconsequences.",
+                    "group": "description",
+                    "x": 224.9999999999997,
+                    "y": -389.7114317029976
+                }
+            ],
+            "edges": [
+                {
+                    "from": 0,
+                    "to": 1
+                },
+                {
+                    "from": 1,
+                    "to": 2
+                },
+                {
+                    "from": 0,
+                    "to": 3
+                },
+                {
+                    "from": 3,
+                    "to": 4
+                },
+                {
+                    "from": 0,
+                    "to": 5
+                },
+                {
+                    "from": 5,
+                    "to": 6
+                },
+                {
+                    "from": 0,
+                    "to": 7
+                },
+                {
+                    "from": 7,
+                    "to": 8
+                },
+                {
+                    "from": 0,
+                    "to": 9
+                },
+                {
+                    "from": 9,
+                    "to": 10
+                },
+                {
+                    "from": 0,
+                    "to": 11
+                },
+                {
+                    "from": 11,
+                    "to": 12
+                }
+            ],
+            "flowchart": {
+                "nodes": [
+                    {
+                        "id": 0,
+                        "label": "A greedy algorithm is a method\nused in computer science to\nsolve optimization problems by\nmaking a sequence of choices,\neach of which looks best at the\nmoment",
+                        "x": 0,
+                        "y": 0,
+                        "widthConstraint": {
+                            "minimum": 240,
+                            "maximum": 300
+                        },
+                        "heightConstraint": {
+                            "minimum": 150
+                        },
+                        "font": {
+                            "size": 15
+                        },
+                        "margin": 12
+                    },
+                    {
+                        "id": 1,
+                        "label": "The core idea is to choose the\noption that gives the most\nimmediate benefit without\nworrying about future\nconsequences",
+                        "x": 0,
+                        "y": 330,
+                        "widthConstraint": {
+                            "minimum": 240,
+                            "maximum": 300
+                        },
+                        "heightConstraint": {
+                            "minimum": 125
+                        },
+                        "font": {
+                            "size": 15
+                        },
+                        "margin": 12
+                    },
+                    {
+                        "id": 2,
+                        "label": "This method is based on two key\nprinciples: the greedy choice\nproperty and optimal\nsubstructure",
+                        "x": 0,
+                        "y": 635,
+                        "widthConstraint": {
+                            "minimum": 240,
+                            "maximum": 300
+                        },
+                        "heightConstraint": {
+                            "minimum": 100
+                        },
+                        "font": {
+                            "size": 15
+                        },
+                        "margin": 12
+                    },
+                    {
+                        "id": 3,
+                        "label": "The working of a greedy\nalgorithm involves starting from\nan initial state, making the\nlocally optimal choice at each\nstep, and continuing this\nprocess until the solution is\ncomplete",
+                        "x": 0,
+                        "y": 915,
+                        "widthConstraint": {
+                            "minimum": 240,
+                            "maximum": 300
+                        },
+                        "heightConstraint": {
+                            "minimum": 175
+                        },
+                        "font": {
+                            "size": 15
+                        },
+                        "margin": 12
+                    },
+                    {
+                        "id": 4,
+                        "label": "It does not revise previous\ndecisions, which makes it faster\nand simpler to implement",
+                        "x": 0,
+                        "y": 1270,
+                        "widthConstraint": {
+                            "minimum": 240,
+                            "maximum": 300
+                        },
+                        "heightConstraint": {
+                            "minimum": 75
+                        },
+                        "font": {
+                            "size": 15
+                        },
+                        "margin": 12
+                    },
+                    {
+                        "id": 5,
+                        "label": "Greedy algorithms offer several\nadvantages",
+                        "x": 0,
+                        "y": 1525,
+                        "widthConstraint": {
+                            "minimum": 240,
+                            "maximum": 300
+                        },
+                        "heightConstraint": {
+                            "minimum": 70
+                        },
+                        "font": {
+                            "size": 15
+                        },
+                        "margin": 12
+                    },
+                    {
+                        "id": 6,
+                        "label": "They are generally easy to code,\nrequire less memory, and are\nefficient in terms of time",
+                        "x": 0,
+                        "y": 1775,
+                        "widthConstraint": {
+                            "minimum": 240,
+                            "maximum": 300
+                        },
+                        "heightConstraint": {
+                            "minimum": 75
+                        },
+                        "font": {
+                            "size": 15
+                        },
+                        "margin": 12
+                    }
+                ],
+                "edges": [
+                    {
+                        "from": 0,
+                        "to": 1,
+                        "arrows": "to",
+                        "smooth": {
+                            "type": "cubicBezier"
+                        }
+                    },
+                    {
+                        "from": 1,
+                        "to": 2,
+                        "arrows": "to",
+                        "smooth": {
+                            "type": "cubicBezier"
+                        }
+                    },
+                    {
+                        "from": 2,
+                        "to": 3,
+                        "arrows": "to",
+                        "smooth": {
+                            "type": "cubicBezier"
+                        }
+                    },
+                    {
+                        "from": 3,
+                        "to": 4,
+                        "arrows": "to",
+                        "smooth": {
+                            "type": "cubicBezier"
+                        }
+                    },
+                    {
+                        "from": 4,
+                        "to": 5,
+                        "arrows": "to",
+                        "smooth": {
+                            "type": "cubicBezier"
+                        }
+                    },
+                    {
+                        "from": 5,
+                        "to": 6,
+                        "arrows": "to",
+                        "smooth": {
+                            "type": "cubicBezier"
+                        }
+                    }
+                ]
+            }
+        },
+        "edited": {
+            "nodes": [
+                {
+                    "id": 0,
+                    "label": "Algorithm",
+                    "group": "main",
+                    "x": 0,
+                    "y": 0
+                },
+                {
+                    "id": 1,
+                    "label": "A method",
+                    "group": "primary",
+                    "x": 250,
+                    "y": 0
+                },
+                {
+                    "id": 2,
+                    "label": "A greedy algorithm is a\nmethod used in computer\nscience to solve\noptimization problems by\nmaking a sequence of\nchoices, each of which\nlooks best at the moment.",
+                    "group": "description",
+                    "x": 450,
+                    "y": 0
+                },
+                {
+                    "id": 3,
+                    "label": "The working",
+                    "group": "primary",
+                    "x": 125,
+                    "y": 216
+                },
+                {
+                    "id": 4,
+                    "label": "The working of a greedy\nalgorithm involves\nstarting from an initial\nstate, making the locally\noptimal choice at each\nstep, and continuing this\nprocess until the\nsolution is complete.",
+                    "group": "description",
+                    "x": 225,
+                    "y": 389
+                },
+                {
+                    "id": 5,
+                    "label": "The solution",
+                    "group": "primary",
+                    "x": -124,
+                    "y": 216
+                },
+                {
+                    "id": 6,
+                    "label": "If the problem does not\nmeet the required\nconditions of the greedy\nchoice property and\noptimal substructure, the\nsolution may be incorrect\nor suboptimal.",
+                    "group": "description",
+                    "x": -224,
+                    "y": 389
+                },
+                {
+                    "id": 7,
+                    "label": "Activity selection",
+                    "group": "primary",
+                    "x": -250,
+                    "y": 3
+                },
+                {
+                    "id": 8,
+                    "label": "Some common applications\ninclude the fractional\nknapsack problem,\nactivity selection,\nHuffman coding,\nDijkstra\u2019s shortest path\nalgorithm, and algorithms\nfor finding minimum\nspanning trees like\nPrim\u2019s and Kruskal\u2019s.",
+                    "group": "description",
+                    "x": -450,
+                    "y": 5
+                },
+                {
+                    "id": 9,
+                    "label": "Which",
+                    "group": "primary",
+                    "x": -125,
+                    "y": -216
+                },
+                {
+                    "id": 10,
+                    "label": "It does not revise\nprevious decisions, which\nmakes it faster and\nsimpler to implement.",
+                    "group": "description",
+                    "x": -225,
+                    "y": -389
+                },
+                {
+                    "id": 11,
+                    "label": "The option",
+                    "group": "primary",
+                    "x": 124,
+                    "y": -216
+                },
+                {
+                    "id": 12,
+                    "label": "The core idea is to\nchoose the option that\ngives the most immediate\nbenefit without worrying\nabout future\nconsequences.",
+                    "group": "description",
+                    "x": 224,
+                    "y": -389
+                }
+            ],
+            "edges": [
+                {
+                    "from": 0,
+                    "to": 1
+                },
+                {
+                    "from": 1,
+                    "to": 2
+                },
+                {
+                    "from": 0,
+                    "to": 3
+                },
+                {
+                    "from": 3,
+                    "to": 4
+                },
+                {
+                    "from": 0,
+                    "to": 5
+                },
+                {
+                    "from": 5,
+                    "to": 6
+                },
+                {
+                    "from": 0,
+                    "to": 7
+                },
+                {
+                    "from": 7,
+                    "to": 8
+                },
+                {
+                    "from": 0,
+                    "to": 9
+                },
+                {
+                    "from": 9,
+                    "to": 10
+                },
+                {
+                    "from": 0,
+                    "to": 11
+                },
+                {
+                    "from": 11,
+                    "to": 12
+                }
+            ]
+        }
+    },
+    {
+        "original": {
+            "nodes": [
+                {
+                    "id": 0,
+                    "label": "A greedy algorithm is a method\nused in computer science to\nsolve optimization problems by\nmaking a sequence of choices,\neach of which looks best at the\nmoment",
+                    "x": 0,
+                    "y": 0,
+                    "widthConstraint": {
+                        "minimum": 240,
+                        "maximum": 300
+                    },
+                    "heightConstraint": {
+                        "minimum": 150
+                    },
+                    "font": {
+                        "size": 15
+                    },
+                    "margin": 12
+                },
+                {
+                    "id": 1,
+                    "label": "The core idea is to choose the\noption that gives the most\nimmediate benefit without\nworrying about future\nconsequences",
+                    "x": 0,
+                    "y": 330,
+                    "widthConstraint": {
+                        "minimum": 240,
+                        "maximum": 300
+                    },
+                    "heightConstraint": {
+                        "minimum": 125
+                    },
+                    "font": {
+                        "size": 15
+                    },
+                    "margin": 12
+                },
+                {
+                    "id": 2,
+                    "label": "This method is based on two key\nprinciples: the greedy choice\nproperty and optimal\nsubstructure",
+                    "x": 0,
+                    "y": 635,
+                    "widthConstraint": {
+                        "minimum": 240,
+                        "maximum": 300
+                    },
+                    "heightConstraint": {
+                        "minimum": 100
+                    },
+                    "font": {
+                        "size": 15
+                    },
+                    "margin": 12
+                },
+                {
+                    "id": 3,
+                    "label": "The working of a greedy\nalgorithm involves starting from\nan initial state, making the\nlocally optimal choice at each\nstep, and continuing this\nprocess until the solution is\ncomplete",
+                    "x": 0,
+                    "y": 915,
+                    "widthConstraint": {
+                        "minimum": 240,
+                        "maximum": 300
+                    },
+                    "heightConstraint": {
+                        "minimum": 175
+                    },
+                    "font": {
+                        "size": 15
+                    },
+                    "margin": 12
+                },
+                {
+                    "id": 4,
+                    "label": "It does not revise previous\ndecisions, which makes it faster\nand simpler to implement",
+                    "x": 0,
+                    "y": 1270,
+                    "widthConstraint": {
+                        "minimum": 240,
+                        "maximum": 300
+                    },
+                    "heightConstraint": {
+                        "minimum": 75
+                    },
+                    "font": {
+                        "size": 15
+                    },
+                    "margin": 12
+                },
+                {
+                    "id": 5,
+                    "label": "Greedy algorithms offer several\nadvantages",
+                    "x": 0,
+                    "y": 1525,
+                    "widthConstraint": {
+                        "minimum": 240,
+                        "maximum": 300
+                    },
+                    "heightConstraint": {
+                        "minimum": 70
+                    },
+                    "font": {
+                        "size": 15
+                    },
+                    "margin": 12
+                },
+                {
+                    "id": 6,
+                    "label": "They are generally easy to code,\nrequire less memory, and are\nefficient in terms of time",
+                    "x": 0,
+                    "y": 1775,
+                    "widthConstraint": {
+                        "minimum": 240,
+                        "maximum": 300
+                    },
+                    "heightConstraint": {
+                        "minimum": 75
+                    },
+                    "font": {
+                        "size": 15
+                    },
+                    "margin": 12
+                }
+            ],
+            "edges": [
+                {
+                    "from": 0,
+                    "to": 1,
+                    "arrows": "to",
+                    "smooth": {
+                        "type": "cubicBezier"
+                    }
+                },
+                {
+                    "from": 1,
+                    "to": 2,
+                    "arrows": "to",
+                    "smooth": {
+                        "type": "cubicBezier"
+                    }
+                },
+                {
+                    "from": 2,
+                    "to": 3,
+                    "arrows": "to",
+                    "smooth": {
+                        "type": "cubicBezier"
+                    }
+                },
+                {
+                    "from": 3,
+                    "to": 4,
+                    "arrows": "to",
+                    "smooth": {
+                        "type": "cubicBezier"
+                    }
+                },
+                {
+                    "from": 4,
+                    "to": 5,
+                    "arrows": "to",
+                    "smooth": {
+                        "type": "cubicBezier"
+                    }
+                },
+                {
+                    "from": 5,
+                    "to": 6,
+                    "arrows": "to",
+                    "smooth": {
+                        "type": "cubicBezier"
+                    }
+                }
+            ]
+        },
+        "edited": {
+            "nodes": [
+                {
+                    "id": 0,
+                    "label": "A greedy algorithm is a method\nused in computer science to\nsolve optimization problems by\nmaking a sequence of choices,\neach of which looks best at the\nmoment",
+                    "x": -975,
+                    "y": -647
+                },
+                {
+                    "id": 1,
+                    "label": "The core idea is to choose the\noption that gives the most\nimmediate benefit without\nworrying about future\nconsequences",
+                    "x": -317,
+                    "y": -627
+                },
+                {
+                    "id": 2,
+                    "label": "This method is based on two key\nprinciples: the greedy choice\nproperty and optimal\nsubstructure",
+                    "x": 408,
+                    "y": -615
+                },
+                {
+                    "id": 3,
+                    "label": "The working of a greedy\nalgorithm involves starting from\nan initial state, making the\nlocally optimal choice at each\nstep, and continuing this\nprocess until the solution is\ncomplete",
+                    "x": 654,
+                    "y": -40
+                },
+                {
+                    "id": 4,
+                    "label": "It does not revise previous\ndecisions, which makes it faster\nand simpler to implement",
+                    "x": 0,
+                    "y": 250
+                },
+                {
+                    "id": 5,
+                    "label": "Greedy algorithms offer several\nadvantages",
+                    "x": -507,
+                    "y": 155
+                },
+                {
+                    "id": 6,
+                    "label": "They are generally easy to code,\nrequire less memory, and are\nefficient in terms of time",
+                    "x": -884,
+                    "y": -142
+                }
+            ],
+            "edges": [
+                {
+                    "from": 0,
+                    "to": 1
+                },
+                {
+                    "from": 1,
+                    "to": 2
+                },
+                {
+                    "from": 2,
+                    "to": 3
+                },
+                {
+                    "from": 3,
+                    "to": 4
+                },
+                {
+                    "from": 4,
+                    "to": 5
+                },
+                {
+                    "from": 5,
+                    "to": 6
+                }
+            ]
+        }
+    },
+    {
+        "original": {
+            "nodes": [
+                {
+                    "id": 0,
+                    "label": "Algorithm",
+                    "group": "main",
+                    "x": 0,
+                    "y": 0
+                },
+                {
+                    "id": 1,
+                    "label": "A method",
+                    "group": "primary",
+                    "x": 250.0,
+                    "y": 0.0
+                },
+                {
+                    "id": 2,
+                    "label": "A greedy algorithm is a\nmethod used in computer\nscience to solve\noptimization problems by\nmaking a sequence of\nchoices, each of which\nlooks best at the moment.",
+                    "group": "description",
+                    "x": 450.0,
+                    "y": 0.0
+                },
+                {
+                    "id": 3,
+                    "label": "The working",
+                    "group": "primary",
+                    "x": 125.00000000000003,
+                    "y": 216.50635094610965
+                },
+                {
+                    "id": 4,
+                    "label": "The working of a greedy\nalgorithm involves\nstarting from an initial\nstate, making the locally\noptimal choice at each\nstep, and continuing this\nprocess until the\nsolution is complete.",
+                    "group": "description",
+                    "x": 225.00000000000006,
+                    "y": 389.71143170299734
+                },
+                {
+                    "id": 5,
+                    "label": "The solution",
+                    "group": "primary",
+                    "x": -124.99999999999994,
+                    "y": 216.50635094610968
+                },
+                {
+                    "id": 6,
+                    "label": "If the problem does not\nmeet the required\nconditions of the greedy\nchoice property and\noptimal substructure, the\nsolution may be incorrect\nor suboptimal.",
+                    "group": "description",
+                    "x": -224.9999999999999,
+                    "y": 389.7114317029974
+                },
+                {
+                    "id": 7,
+                    "label": "Activity selection",
+                    "group": "primary",
+                    "x": -250.0,
+                    "y": 3.061616997868383e-14
+                },
+                {
+                    "id": 8,
+                    "label": "Some common applications\ninclude the fractional\nknapsack problem,\nactivity selection,\nHuffman coding,\nDijkstra\u2019s shortest path\nalgorithm, and algorithms\nfor finding minimum\nspanning trees like\nPrim\u2019s and Kruskal\u2019s.",
+                    "group": "description",
+                    "x": -450.0,
+                    "y": 5.510910596163089e-14
+                },
+                {
+                    "id": 9,
+                    "label": "Which",
+                    "group": "primary",
+                    "x": -125.00000000000011,
+                    "y": -216.50635094610962
+                },
+                {
+                    "id": 10,
+                    "label": "It does not revise\nprevious decisions, which\nmakes it faster and\nsimpler to implement.",
+                    "group": "description",
+                    "x": -225.0000000000002,
+                    "y": -389.71143170299734
+                },
+                {
+                    "id": 11,
+                    "label": "The option",
+                    "group": "primary",
+                    "x": 124.99999999999983,
+                    "y": -216.50635094610976
+                },
+                {
+                    "id": 12,
+                    "label": "The core idea is to\nchoose the option that\ngives the most immediate\nbenefit without worrying\nabout future\nconsequences.",
+                    "group": "description",
+                    "x": 224.9999999999997,
+                    "y": -389.7114317029976
+                }
+            ],
+            "edges": [
+                {
+                    "from": 0,
+                    "to": 1
+                },
+                {
+                    "from": 1,
+                    "to": 2
+                },
+                {
+                    "from": 0,
+                    "to": 3
+                },
+                {
+                    "from": 3,
+                    "to": 4
+                },
+                {
+                    "from": 0,
+                    "to": 5
+                },
+                {
+                    "from": 5,
+                    "to": 6
+                },
+                {
+                    "from": 0,
+                    "to": 7
+                },
+                {
+                    "from": 7,
+                    "to": 8
+                },
+                {
+                    "from": 0,
+                    "to": 9
+                },
+                {
+                    "from": 9,
+                    "to": 10
+                },
+                {
+                    "from": 0,
+                    "to": 11
+                },
+                {
+                    "from": 11,
+                    "to": 12
+                }
+            ],
+            "summary": "A greedy algorithm is a method used in computer science to solve optimization problems by making a sequence of choices, each of which looks best at the moment. The working of a greedy algorithm involves starting from an initial state, making the locally optimal choice at each step, and continuing this process until the solution is complete. Greedy algorithms offer several advantages."
+        },
+        "edited": {
+            "nodes": [
+                {
+                    "id": 0,
+                    "label": "Algorithm",
+                    "group": "main",
+                    "x": 0,
+                    "y": 0
+                },
+                {
+                    "id": 1,
+                    "label": "A method",
+                    "group": "primary",
+                    "x": 250,
+                    "y": 0
+                },
+                {
+                    "id": 2,
+                    "label": "A greedy algorithm is a\nmethod used in computer\nscience to solve\noptimization problems by\nmaking a sequence of\nchoices, each of which\nlooks best at the moment.",
+                    "group": "description",
+                    "x": 450,
+                    "y": 0
+                },
+                {
+                    "id": 3,
+                    "label": "The working",
+                    "group": "primary",
+                    "x": 125,
+                    "y": 216
+                },
+                {
+                    "id": 4,
+                    "label": "The working of a greedy\nalgorithm involves\nstarting from an initial\nstate, making the locally\noptimal choice at each\nstep, and continuing this\nprocess until the\nsolution is complete.",
+                    "group": "description",
+                    "x": 225,
+                    "y": 389
+                },
+                {
+                    "id": 5,
+                    "label": "The solution",
+                    "group": "primary",
+                    "x": -124,
+                    "y": 216
+                },
+                {
+                    "id": 6,
+                    "label": "If the problem does not\nmeet the required\nconditions of the greedy\nchoice property and\noptimal substructure, the\nsolution may be incorrect\nor suboptimal.",
+                    "group": "description",
+                    "x": -224,
+                    "y": 389
+                },
+                {
+                    "id": 7,
+                    "label": "Activity selection",
+                    "group": "primary",
+                    "x": -250,
+                    "y": 3
+                },
+                {
+                    "id": 8,
+                    "label": "Some common applications\ninclude the fractional\nknapsack problem,\nactivity selection,\nHuffman coding,\nDijkstra\u2019s shortest path\nalgorithm, and algorithms\nfor finding minimum\nspanning trees like\nPrim\u2019s and Kruskal\u2019s.",
+                    "group": "description",
+                    "x": -450,
+                    "y": 5
+                },
+                {
+                    "id": 9,
+                    "label": "Which",
+                    "group": "primary",
+                    "x": -125,
+                    "y": -216
+                },
+                {
+                    "id": 10,
+                    "label": "It does not revise\nprevious decisions, which\nmakes it faster and\nsimpler to implement.",
+                    "group": "description",
+                    "x": -225,
+                    "y": -389
+                },
+                {
+                    "id": 11,
+                    "label": "The option",
+                    "group": "primary",
+                    "x": 124,
+                    "y": -216
+                },
+                {
+                    "id": 12,
+                    "label": "The core idea is to\nchoose the option that\ngives the most immediate\nbenefit without worrying\nabout future\nconsequences.",
+                    "group": "description",
+                    "x": 224,
+                    "y": -389
+                }
+            ],
+            "edges": [
+                {
+                    "from": 0,
+                    "to": 1
+                },
+                {
+                    "from": 1,
+                    "to": 2
+                },
+                {
+                    "from": 0,
+                    "to": 3
+                },
+                {
+                    "from": 3,
+                    "to": 4
+                },
+                {
+                    "from": 0,
+                    "to": 5
+                },
+                {
+                    "from": 5,
+                    "to": 6
+                },
+                {
+                    "from": 0,
+                    "to": 7
+                },
+                {
+                    "from": 7,
+                    "to": 8
+                },
+                {
+                    "from": 0,
+                    "to": 9
+                },
+                {
+                    "from": 9,
+                    "to": 10
+                },
+                {
+                    "from": 0,
+                    "to": 11
+                },
+                {
+                    "from": 11,
+                    "to": 12
+                }
+            ]
+        }
+    },
+    {
+        "original": {
+            "nodes": [
+                {
+                    "id": 0,
+                    "label": "Algorithm",
+                    "group": "main",
+                    "x": 0,
+                    "y": 0
+                },
+                {
+                    "id": 1,
+                    "label": "A method",
+                    "group": "primary",
+                    "x": 250.0,
+                    "y": 0.0
+                },
+                {
+                    "id": 2,
+                    "label": "A greedy algorithm is a\nmethod used in computer\nscience to solve\noptimization problems by\nmaking a sequence of\nchoices, each of which\nlooks best at the moment.",
+                    "group": "description",
+                    "x": 450.0,
+                    "y": 0.0
+                },
+                {
+                    "id": 3,
+                    "label": "The working",
+                    "group": "primary",
+                    "x": 125.00000000000003,
+                    "y": 216.50635094610965
+                },
+                {
+                    "id": 4,
+                    "label": "The working of a greedy\nalgorithm involves\nstarting from an initial\nstate, making the locally\noptimal choice at each\nstep, and continuing this\nprocess until the\nsolution is complete.",
+                    "group": "description",
+                    "x": 225.00000000000006,
+                    "y": 389.71143170299734
+                },
+                {
+                    "id": 5,
+                    "label": "The solution",
+                    "group": "primary",
+                    "x": -124.99999999999994,
+                    "y": 216.50635094610968
+                },
+                {
+                    "id": 6,
+                    "label": "If the problem does not\nmeet the required\nconditions of the greedy\nchoice property and\noptimal substructure, the\nsolution may be incorrect\nor suboptimal.",
+                    "group": "description",
+                    "x": -224.9999999999999,
+                    "y": 389.7114317029974
+                },
+                {
+                    "id": 7,
+                    "label": "Activity selection",
+                    "group": "primary",
+                    "x": -250.0,
+                    "y": 3.061616997868383e-14
+                },
+                {
+                    "id": 8,
+                    "label": "Some common applications\ninclude the fractional\nknapsack problem,\nactivity selection,\nHuffman coding,\nDijkstra\u2019s shortest path\nalgorithm, and algorithms\nfor finding minimum\nspanning trees like\nPrim\u2019s and Kruskal\u2019s.",
+                    "group": "description",
+                    "x": -450.0,
+                    "y": 5.510910596163089e-14
+                },
+                {
+                    "id": 9,
+                    "label": "Which",
+                    "group": "primary",
+                    "x": -125.00000000000011,
+                    "y": -216.50635094610962
+                },
+                {
+                    "id": 10,
+                    "label": "It does not revise\nprevious decisions, which\nmakes it faster and\nsimpler to implement.",
+                    "group": "description",
+                    "x": -225.0000000000002,
+                    "y": -389.71143170299734
+                },
+                {
+                    "id": 11,
+                    "label": "The option",
+                    "group": "primary",
+                    "x": 124.99999999999983,
+                    "y": -216.50635094610976
+                },
+                {
+                    "id": 12,
+                    "label": "The core idea is to\nchoose the option that\ngives the most immediate\nbenefit without worrying\nabout future\nconsequences.",
+                    "group": "description",
+                    "x": 224.9999999999997,
+                    "y": -389.7114317029976
+                }
+            ],
+            "edges": [
+                {
+                    "from": 0,
+                    "to": 1
+                },
+                {
+                    "from": 1,
+                    "to": 2
+                },
+                {
+                    "from": 0,
+                    "to": 3
+                },
+                {
+                    "from": 3,
+                    "to": 4
+                },
+                {
+                    "from": 0,
+                    "to": 5
+                },
+                {
+                    "from": 5,
+                    "to": 6
+                },
+                {
+                    "from": 0,
+                    "to": 7
+                },
+                {
+                    "from": 7,
+                    "to": 8
+                },
+                {
+                    "from": 0,
+                    "to": 9
+                },
+                {
+                    "from": 9,
+                    "to": 10
+                },
+                {
+                    "from": 0,
+                    "to": 11
+                },
+                {
+                    "from": 11,
+                    "to": 12
+                }
+            ]
+        },
+        "edited": {
+            "nodes": [
+                {
+                    "id": 0,
+                    "label": "Algorithm",
+                    "group": "main",
+                    "x": 0,
+                    "y": 0
+                },
+                {
+                    "id": 1,
+                    "label": "A method",
+                    "group": "primary",
+                    "x": 250,
+                    "y": 0
+                },
+                {
+                    "id": 2,
+                    "label": "A greedy algorithm is a\nmethod used in computer\nscience to solve\noptimization problems by\nmaking a sequence of\nchoices, each of which\nlooks best at the moment.",
+                    "group": "description",
+                    "x": 450,
+                    "y": 0
+                },
+                {
+                    "id": 3,
+                    "label": "The working",
+                    "group": "primary",
+                    "x": 125,
+                    "y": 216
+                },
+                {
+                    "id": 4,
+                    "label": "The working of a greedy\nalgorithm involves\nstarting from an initial\nstate, making the locally\noptimal choice at each\nstep, and continuing this\nprocess until the\nsolution is complete.",
+                    "group": "description",
+                    "x": 225,
+                    "y": 389
+                },
+                {
+                    "id": 5,
+                    "label": "The solution",
+                    "group": "primary",
+                    "x": -124,
+                    "y": 216
+                },
+                {
+                    "id": 6,
+                    "label": "If the problem does not\nmeet the required\nconditions of the greedy\nchoice property and\noptimal substructure, the\nsolution may be incorrect\nor suboptimal.",
+                    "group": "description",
+                    "x": -224,
+                    "y": 389
+                },
+                {
+                    "id": 7,
+                    "label": "Activity selection",
+                    "group": "primary",
+                    "x": -250,
+                    "y": 3
+                },
+                {
+                    "id": 8,
+                    "label": "Some common applications\ninclude the fractional\nknapsack problem,\nactivity selection,\nHuffman coding,\nDijkstra\u2019s shortest path\nalgorithm, and algorithms\nfor finding minimum\nspanning trees like\nPrim\u2019s and Kruskal\u2019s.",
+                    "group": "description",
+                    "x": -450,
+                    "y": 5
+                },
+                {
+                    "id": 9,
+                    "label": "Which",
+                    "group": "primary",
+                    "x": -125,
+                    "y": -216
+                },
+                {
+                    "id": 10,
+                    "label": "It does not revise\nprevious decisions, which\nmakes it faster and\nsimpler to implement.",
+                    "group": "description",
+                    "x": -225,
+                    "y": -389
+                },
+                {
+                    "id": 11,
+                    "label": "The option",
+                    "group": "primary",
+                    "x": 124,
+                    "y": -216
+                },
+                {
+                    "id": 12,
+                    "label": "The core idea is to\nchoose the option that\ngives the most immediate\nbenefit without worrying\nabout future\nconsequences.",
+                    "group": "description",
+                    "x": 224,
+                    "y": -389
+                }
+            ],
+            "edges": [
+                {
+                    "from": 0,
+                    "to": 1
+                },
+                {
+                    "from": 1,
+                    "to": 2
+                },
+                {
+                    "from": 0,
+                    "to": 3
+                },
+                {
+                    "from": 3,
+                    "to": 4
+                },
+                {
+                    "from": 0,
+                    "to": 5
+                },
+                {
+                    "from": 5,
+                    "to": 6
+                },
+                {
+                    "from": 0,
+                    "to": 7
+                },
+                {
+                    "from": 7,
+                    "to": 8
+                },
+                {
+                    "from": 0,
+                    "to": 9
+                },
+                {
+                    "from": 9,
+                    "to": 10
+                },
+                {
+                    "from": 0,
+                    "to": 11
+                },
+                {
+                    "from": 11,
+                    "to": 12
+                }
+            ]
+        }
+    },
+    {
+        "original": {
+            "nodes": [
+                {
+                    "id": 0,
+                    "label": "Algorithm",
+                    "group": "main",
+                    "x": 0,
+                    "y": 0
+                },
+                {
+                    "id": 1,
+                    "label": "A method",
+                    "group": "primary",
+                    "x": 250.0,
+                    "y": 0.0
+                },
+                {
+                    "id": 2,
+                    "label": "A greedy algorithm is a\nmethod used in computer\nscience to solve\noptimization problems by\nmaking a sequence of\nchoices, each of which\nlooks best at the moment.",
+                    "group": "description",
+                    "x": 450.0,
+                    "y": 0.0
+                },
+                {
+                    "id": 3,
+                    "label": "The working",
+                    "group": "primary",
+                    "x": 125.00000000000003,
+                    "y": 216.50635094610965
+                },
+                {
+                    "id": 4,
+                    "label": "The working of a greedy\nalgorithm involves\nstarting from an initial\nstate, making the locally\noptimal choice at each\nstep, and continuing this\nprocess until the\nsolution is complete.",
+                    "group": "description",
+                    "x": 225.00000000000006,
+                    "y": 389.71143170299734
+                },
+                {
+                    "id": 5,
+                    "label": "The solution",
+                    "group": "primary",
+                    "x": -124.99999999999994,
+                    "y": 216.50635094610968
+                },
+                {
+                    "id": 6,
+                    "label": "If the problem does not\nmeet the required\nconditions of the greedy\nchoice property and\noptimal substructure, the\nsolution may be incorrect\nor suboptimal.",
+                    "group": "description",
+                    "x": -224.9999999999999,
+                    "y": 389.7114317029974
+                },
+                {
+                    "id": 7,
+                    "label": "Activity selection",
+                    "group": "primary",
+                    "x": -250.0,
+                    "y": 3.061616997868383e-14
+                },
+                {
+                    "id": 8,
+                    "label": "Some common applications\ninclude the fractional\nknapsack problem,\nactivity selection,\nHuffman coding,\nDijkstra\u2019s shortest path\nalgorithm, and algorithms\nfor finding minimum\nspanning trees like\nPrim\u2019s and Kruskal\u2019s.",
+                    "group": "description",
+                    "x": -450.0,
+                    "y": 5.510910596163089e-14
+                },
+                {
+                    "id": 9,
+                    "label": "Which",
+                    "group": "primary",
+                    "x": -125.00000000000011,
+                    "y": -216.50635094610962
+                },
+                {
+                    "id": 10,
+                    "label": "It does not revise\nprevious decisions, which\nmakes it faster and\nsimpler to implement.",
+                    "group": "description",
+                    "x": -225.0000000000002,
+                    "y": -389.71143170299734
+                },
+                {
+                    "id": 11,
+                    "label": "The option",
+                    "group": "primary",
+                    "x": 124.99999999999983,
+                    "y": -216.50635094610976
+                },
+                {
+                    "id": 12,
+                    "label": "The core idea is to\nchoose the option that\ngives the most immediate\nbenefit without worrying\nabout future\nconsequences.",
+                    "group": "description",
+                    "x": 224.9999999999997,
+                    "y": -389.7114317029976
+                }
+            ],
+            "edges": [
+                {
+                    "from": 0,
+                    "to": 1
+                },
+                {
+                    "from": 1,
+                    "to": 2
+                },
+                {
+                    "from": 0,
+                    "to": 3
+                },
+                {
+                    "from": 3,
+                    "to": 4
+                },
+                {
+                    "from": 0,
+                    "to": 5
+                },
+                {
+                    "from": 5,
+                    "to": 6
+                },
+                {
+                    "from": 0,
+                    "to": 7
+                },
+                {
+                    "from": 7,
+                    "to": 8
+                },
+                {
+                    "from": 0,
+                    "to": 9
+                },
+                {
+                    "from": 9,
+                    "to": 10
+                },
+                {
+                    "from": 0,
+                    "to": 11
+                },
+                {
+                    "from": 11,
+                    "to": 12
+                }
+            ],
+            "flowchart": {
+                "nodes": [
+                    {
+                        "id": 0,
+                        "label": "A greedy algorithm is a method\nused in computer science to\nsolve optimization problems by\nmaking a sequence of choices,\neach of which looks best at the\nmoment",
+                        "x": 0,
+                        "y": 0,
+                        "widthConstraint": {
+                            "minimum": 240,
+                            "maximum": 300
+                        },
+                        "heightConstraint": {
+                            "minimum": 150
+                        },
+                        "font": {
+                            "size": 15
+                        },
+                        "margin": 12
+                    },
+                    {
+                        "id": 1,
+                        "label": "The core idea is to choose the\noption that gives the most\nimmediate benefit without\nworrying about future\nconsequences",
+                        "x": 0,
+                        "y": 330,
+                        "widthConstraint": {
+                            "minimum": 240,
+                            "maximum": 300
+                        },
+                        "heightConstraint": {
+                            "minimum": 125
+                        },
+                        "font": {
+                            "size": 15
+                        },
+                        "margin": 12
+                    },
+                    {
+                        "id": 2,
+                        "label": "This method is based on two key\nprinciples: the greedy choice\nproperty and optimal\nsubstructure",
+                        "x": 0,
+                        "y": 635,
+                        "widthConstraint": {
+                            "minimum": 240,
+                            "maximum": 300
+                        },
+                        "heightConstraint": {
+                            "minimum": 100
+                        },
+                        "font": {
+                            "size": 15
+                        },
+                        "margin": 12
+                    },
+                    {
+                        "id": 3,
+                        "label": "The working of a greedy\nalgorithm involves starting from\nan initial state, making the\nlocally optimal choice at each\nstep, and continuing this\nprocess until the solution is\ncomplete",
+                        "x": 0,
+                        "y": 915,
+                        "widthConstraint": {
+                            "minimum": 240,
+                            "maximum": 300
+                        },
+                        "heightConstraint": {
+                            "minimum": 175
+                        },
+                        "font": {
+                            "size": 15
+                        },
+                        "margin": 12
+                    },
+                    {
+                        "id": 4,
+                        "label": "It does not revise previous\ndecisions, which makes it faster\nand simpler to implement",
+                        "x": 0,
+                        "y": 1270,
+                        "widthConstraint": {
+                            "minimum": 240,
+                            "maximum": 300
+                        },
+                        "heightConstraint": {
+                            "minimum": 75
+                        },
+                        "font": {
+                            "size": 15
+                        },
+                        "margin": 12
+                    },
+                    {
+                        "id": 5,
+                        "label": "Greedy algorithms offer several\nadvantages",
+                        "x": 0,
+                        "y": 1525,
+                        "widthConstraint": {
+                            "minimum": 240,
+                            "maximum": 300
+                        },
+                        "heightConstraint": {
+                            "minimum": 70
+                        },
+                        "font": {
+                            "size": 15
+                        },
+                        "margin": 12
+                    },
+                    {
+                        "id": 6,
+                        "label": "They are generally easy to code,\nrequire less memory, and are\nefficient in terms of time",
+                        "x": 0,
+                        "y": 1775,
+                        "widthConstraint": {
+                            "minimum": 240,
+                            "maximum": 300
+                        },
+                        "heightConstraint": {
+                            "minimum": 75
+                        },
+                        "font": {
+                            "size": 15
+                        },
+                        "margin": 12
+                    }
+                ],
+                "edges": [
+                    {
+                        "from": 0,
+                        "to": 1,
+                        "arrows": "to",
+                        "smooth": {
+                            "type": "cubicBezier"
+                        }
+                    },
+                    {
+                        "from": 1,
+                        "to": 2,
+                        "arrows": "to",
+                        "smooth": {
+                            "type": "cubicBezier"
+                        }
+                    },
+                    {
+                        "from": 2,
+                        "to": 3,
+                        "arrows": "to",
+                        "smooth": {
+                            "type": "cubicBezier"
+                        }
+                    },
+                    {
+                        "from": 3,
+                        "to": 4,
+                        "arrows": "to",
+                        "smooth": {
+                            "type": "cubicBezier"
+                        }
+                    },
+                    {
+                        "from": 4,
+                        "to": 5,
+                        "arrows": "to",
+                        "smooth": {
+                            "type": "cubicBezier"
+                        }
+                    },
+                    {
+                        "from": 5,
+                        "to": 6,
+                        "arrows": "to",
+                        "smooth": {
+                            "type": "cubicBezier"
+                        }
+                    }
+                ]
+            }
+        },
+        "edited": {
+            "nodes": [
+                {
+                    "id": 0,
+                    "label": "Algorithm",
+                    "group": "main",
+                    "x": 0,
+                    "y": 0
+                },
+                {
+                    "id": 1,
+                    "label": "A method",
+                    "group": "primary",
+                    "x": 250,
+                    "y": 0
+                },
+                {
+                    "id": 2,
+                    "label": "A greedy algorithm is a\nmethod used in computer\nscience to solve\noptimization problems by\nmaking a sequence of\nchoices, each of which\nlooks best at the moment.",
+                    "group": "description",
+                    "x": 450,
+                    "y": 0
+                },
+                {
+                    "id": 3,
+                    "label": "The working",
+                    "group": "primary",
+                    "x": 125,
+                    "y": 216
+                },
+                {
+                    "id": 4,
+                    "label": "The working of a greedy\nalgorithm involves\nstarting from an initial\nstate, making the locally\noptimal choice at each\nstep, and continuing this\nprocess until the\nsolution is complete.",
+                    "group": "description",
+                    "x": 225,
+                    "y": 389
+                },
+                {
+                    "id": 5,
+                    "label": "The solution",
+                    "group": "primary",
+                    "x": -124,
+                    "y": 216
+                },
+                {
+                    "id": 6,
+                    "label": "If the problem does not\nmeet the required\nconditions of the greedy\nchoice property and\noptimal substructure, the\nsolution may be incorrect\nor suboptimal.",
+                    "group": "description",
+                    "x": -224,
+                    "y": 389
+                },
+                {
+                    "id": 7,
+                    "label": "Activity selection",
+                    "group": "primary",
+                    "x": -250,
+                    "y": 3
+                },
+                {
+                    "id": 8,
+                    "label": "Some common applications\ninclude the fractional\nknapsack problem,\nactivity selection,\nHuffman coding,\nDijkstra\u2019s shortest path\nalgorithm, and algorithms\nfor finding minimum\nspanning trees like\nPrim\u2019s and Kruskal\u2019s.",
+                    "group": "description",
+                    "x": -450,
+                    "y": 5
+                },
+                {
+                    "id": 9,
+                    "label": "Which",
+                    "group": "primary",
+                    "x": -125,
+                    "y": -216
+                },
+                {
+                    "id": 10,
+                    "label": "It does not revise\nprevious decisions, which\nmakes it faster and\nsimpler to implement.",
+                    "group": "description",
+                    "x": -225,
+                    "y": -389
+                },
+                {
+                    "id": 11,
+                    "label": "The option",
+                    "group": "primary",
+                    "x": 124,
+                    "y": -216
+                },
+                {
+                    "id": 12,
+                    "label": "The core idea is to\nchoose the option that\ngives the most immediate\nbenefit without worrying\nabout future\nconsequences.",
+                    "group": "description",
+                    "x": 224,
+                    "y": -389
+                }
+            ],
+            "edges": [
+                {
+                    "from": 0,
+                    "to": 1
+                },
+                {
+                    "from": 1,
+                    "to": 2
+                },
+                {
+                    "from": 0,
+                    "to": 3
+                },
+                {
+                    "from": 3,
+                    "to": 4
+                },
+                {
+                    "from": 0,
+                    "to": 5
+                },
+                {
+                    "from": 5,
+                    "to": 6
+                },
+                {
+                    "from": 0,
+                    "to": 7
+                },
+                {
+                    "from": 7,
+                    "to": 8
+                },
+                {
+                    "from": 0,
+                    "to": 9
+                },
+                {
+                    "from": 9,
+                    "to": 10
+                },
+                {
+                    "from": 0,
+                    "to": 11
+                },
+                {
+                    "from": 11,
+                    "to": 12
+                }
+            ]
+        }
+    },
+    {
+        "original": {
+            "nodes": [
+                {
+                    "id": 0,
+                    "label": "A greedy algorithm is a method\nused in computer science to\nsolve optimization problems by\nmaking a sequence of choices,\neach of which looks best at the\nmoment",
+                    "x": 0,
+                    "y": 0,
+                    "widthConstraint": {
+                        "minimum": 240,
+                        "maximum": 300
+                    },
+                    "heightConstraint": {
+                        "minimum": 150
+                    },
+                    "font": {
+                        "size": 15
+                    },
+                    "margin": 12
+                },
+                {
+                    "id": 1,
+                    "label": "The core idea is to choose the\noption that gives the most\nimmediate benefit without\nworrying about future\nconsequences",
+                    "x": 0,
+                    "y": 330,
+                    "widthConstraint": {
+                        "minimum": 240,
+                        "maximum": 300
+                    },
+                    "heightConstraint": {
+                        "minimum": 125
+                    },
+                    "font": {
+                        "size": 15
+                    },
+                    "margin": 12
+                },
+                {
+                    "id": 2,
+                    "label": "This method is based on two key\nprinciples: the greedy choice\nproperty and optimal\nsubstructure",
+                    "x": 0,
+                    "y": 635,
+                    "widthConstraint": {
+                        "minimum": 240,
+                        "maximum": 300
+                    },
+                    "heightConstraint": {
+                        "minimum": 100
+                    },
+                    "font": {
+                        "size": 15
+                    },
+                    "margin": 12
+                },
+                {
+                    "id": 3,
+                    "label": "The working of a greedy\nalgorithm involves starting from\nan initial state, making the\nlocally optimal choice at each\nstep, and continuing this\nprocess until the solution is\ncomplete",
+                    "x": 0,
+                    "y": 915,
+                    "widthConstraint": {
+                        "minimum": 240,
+                        "maximum": 300
+                    },
+                    "heightConstraint": {
+                        "minimum": 175
+                    },
+                    "font": {
+                        "size": 15
+                    },
+                    "margin": 12
+                },
+                {
+                    "id": 4,
+                    "label": "It does not revise previous\ndecisions, which makes it faster\nand simpler to implement",
+                    "x": 0,
+                    "y": 1270,
+                    "widthConstraint": {
+                        "minimum": 240,
+                        "maximum": 300
+                    },
+                    "heightConstraint": {
+                        "minimum": 75
+                    },
+                    "font": {
+                        "size": 15
+                    },
+                    "margin": 12
+                },
+                {
+                    "id": 5,
+                    "label": "Greedy algorithms offer several\nadvantages",
+                    "x": 0,
+                    "y": 1525,
+                    "widthConstraint": {
+                        "minimum": 240,
+                        "maximum": 300
+                    },
+                    "heightConstraint": {
+                        "minimum": 70
+                    },
+                    "font": {
+                        "size": 15
+                    },
+                    "margin": 12
+                },
+                {
+                    "id": 6,
+                    "label": "They are generally easy to code,\nrequire less memory, and are\nefficient in terms of time",
+                    "x": 0,
+                    "y": 1775,
+                    "widthConstraint": {
+                        "minimum": 240,
+                        "maximum": 300
+                    },
+                    "heightConstraint": {
+                        "minimum": 75
+                    },
+                    "font": {
+                        "size": 15
+                    },
+                    "margin": 12
+                }
+            ],
+            "edges": [
+                {
+                    "from": 0,
+                    "to": 1,
+                    "arrows": "to",
+                    "smooth": {
+                        "type": "cubicBezier"
+                    }
+                },
+                {
+                    "from": 1,
+                    "to": 2,
+                    "arrows": "to",
+                    "smooth": {
+                        "type": "cubicBezier"
+                    }
+                },
+                {
+                    "from": 2,
+                    "to": 3,
+                    "arrows": "to",
+                    "smooth": {
+                        "type": "cubicBezier"
+                    }
+                },
+                {
+                    "from": 3,
+                    "to": 4,
+                    "arrows": "to",
+                    "smooth": {
+                        "type": "cubicBezier"
+                    }
+                },
+                {
+                    "from": 4,
+                    "to": 5,
+                    "arrows": "to",
+                    "smooth": {
+                        "type": "cubicBezier"
+                    }
+                },
+                {
+                    "from": 5,
+                    "to": 6,
+                    "arrows": "to",
+                    "smooth": {
+                        "type": "cubicBezier"
+                    }
+                }
+            ]
+        },
+        "edited": {
+            "nodes": [
+                {
+                    "id": 0,
+                    "label": "A greedy algorithm is a method\nused in computer science to\nsolve optimization problems by\nmaking a sequence of choices,\neach of which looks best at the\nmoment",
+                    "x": -955,
+                    "y": -564
+                },
+                {
+                    "id": 1,
+                    "label": "The core idea is to choose the\noption that gives the most\nimmediate benefit without\nworrying about future\nconsequences",
+                    "x": -285,
+                    "y": -555
+                },
+                {
+                    "id": 2,
+                    "label": "This method is based on two key\nprinciples: the greedy choice\nproperty and optimal\nsubstructure",
+                    "x": 511,
+                    "y": -575
+                },
+                {
+                    "id": 3,
+                    "label": "The working of a greedy\nalgorithm involves starting from\nan initial state, making the\nlocally optimal choice at each\nstep, and continuing this\nprocess until the solution is\ncomplete",
+                    "x": 563,
+                    "y": -36
+                },
+                {
+                    "id": 4,
+                    "label": "It does not revise previous\ndecisions, which makes it faster\nand simpler to implement",
+                    "x": -52,
+                    "y": -15
+                },
+                {
+                    "id": 5,
+                    "label": "Greedy algorithms offer several\nadvantages",
+                    "x": 0,
+                    "y": 500
+                },
+                {
+                    "id": 6,
+                    "label": "They are generally easy to code,\nrequire less memory, and are\nefficient in terms of time",
+                    "x": -630,
+                    "y": 472
+                }
+            ],
+            "edges": [
+                {
+                    "from": 0,
+                    "to": 1
+                },
+                {
+                    "from": 1,
+                    "to": 2
+                },
+                {
+                    "from": 2,
+                    "to": 3
+                },
+                {
+                    "from": 3,
+                    "to": 4
+                },
+                {
+                    "from": 4,
+                    "to": 5
+                },
+                {
+                    "from": 5,
+                    "to": 6
+                }
+            ]
+        }
+    },
+    {
+        "original": {
+            "nodes": [
+                {
+                    "id": 0,
+                    "label": "Algorithm",
+                    "group": "main",
+                    "x": 0,
+                    "y": 0
+                },
+                {
+                    "id": 1,
+                    "label": "A method",
+                    "group": "primary",
+                    "x": 250.0,
+                    "y": 0.0
+                },
+                {
+                    "id": 2,
+                    "label": "A greedy algorithm is a\nmethod used in computer\nscience to solve\noptimization problems by\nmaking a sequence of\nchoices, each of which\nlooks best at the moment.",
+                    "group": "description",
+                    "x": 450.0,
+                    "y": 0.0
+                },
+                {
+                    "id": 3,
+                    "label": "The working",
+                    "group": "primary",
+                    "x": 125.00000000000003,
+                    "y": 216.50635094610965
+                },
+                {
+                    "id": 4,
+                    "label": "The working of a greedy\nalgorithm involves\nstarting from an initial\nstate, making the locally\noptimal choice at each\nstep, and continuing this\nprocess until the\nsolution is complete.",
+                    "group": "description",
+                    "x": 225.00000000000006,
+                    "y": 389.71143170299734
+                },
+                {
+                    "id": 5,
+                    "label": "The solution",
+                    "group": "primary",
+                    "x": -124.99999999999994,
+                    "y": 216.50635094610968
+                },
+                {
+                    "id": 6,
+                    "label": "If the problem does not\nmeet the required\nconditions of the greedy\nchoice property and\noptimal substructure, the\nsolution may be incorrect\nor suboptimal.",
+                    "group": "description",
+                    "x": -224.9999999999999,
+                    "y": 389.7114317029974
+                },
+                {
+                    "id": 7,
+                    "label": "Activity selection",
+                    "group": "primary",
+                    "x": -250.0,
+                    "y": 3.061616997868383e-14
+                },
+                {
+                    "id": 8,
+                    "label": "Some common applications\ninclude the fractional\nknapsack problem,\nactivity selection,\nHuffman coding,\nDijkstra\u2019s shortest path\nalgorithm, and algorithms\nfor finding minimum\nspanning trees like\nPrim\u2019s and Kruskal\u2019s.",
+                    "group": "description",
+                    "x": -450.0,
+                    "y": 5.510910596163089e-14
+                },
+                {
+                    "id": 9,
+                    "label": "Which",
+                    "group": "primary",
+                    "x": -125.00000000000011,
+                    "y": -216.50635094610962
+                },
+                {
+                    "id": 10,
+                    "label": "It does not revise\nprevious decisions, which\nmakes it faster and\nsimpler to implement.",
+                    "group": "description",
+                    "x": -225.0000000000002,
+                    "y": -389.71143170299734
+                },
+                {
+                    "id": 11,
+                    "label": "The option",
+                    "group": "primary",
+                    "x": 124.99999999999983,
+                    "y": -216.50635094610976
+                },
+                {
+                    "id": 12,
+                    "label": "The core idea is to\nchoose the option that\ngives the most immediate\nbenefit without worrying\nabout future\nconsequences.",
+                    "group": "description",
+                    "x": 224.9999999999997,
+                    "y": -389.7114317029976
+                }
+            ],
+            "edges": [
+                {
+                    "from": 0,
+                    "to": 1
+                },
+                {
+                    "from": 1,
+                    "to": 2
+                },
+                {
+                    "from": 0,
+                    "to": 3
+                },
+                {
+                    "from": 3,
+                    "to": 4
+                },
+                {
+                    "from": 0,
+                    "to": 5
+                },
+                {
+                    "from": 5,
+                    "to": 6
+                },
+                {
+                    "from": 0,
+                    "to": 7
+                },
+                {
+                    "from": 7,
+                    "to": 8
+                },
+                {
+                    "from": 0,
+                    "to": 9
+                },
+                {
+                    "from": 9,
+                    "to": 10
+                },
+                {
+                    "from": 0,
+                    "to": 11
+                },
+                {
+                    "from": 11,
+                    "to": 12
+                }
+            ],
+            "summary": "A greedy algorithm is a method used in computer science to solve optimization problems by making a sequence of choices, each of which looks best at the moment. The working of a greedy algorithm involves starting from an initial state, making the locally optimal choice at each step, and continuing this process until the solution is complete. Greedy algorithms offer several advantages."
+        },
+        "edited": {
+            "nodes": [
+                {
+                    "id": 0,
+                    "label": "Algorithm",
+                    "group": "main",
+                    "x": 0,
+                    "y": 0
+                },
+                {
+                    "id": 1,
+                    "label": "A method",
+                    "group": "primary",
+                    "x": 250,
+                    "y": 0
+                },
+                {
+                    "id": 2,
+                    "label": "A greedy algorithm is a\nmethod used in computer\nscience to solve\noptimization problems by\nmaking a sequence of\nchoices, each of which\nlooks best at the moment.",
+                    "group": "description",
+                    "x": 450,
+                    "y": 0
+                },
+                {
+                    "id": 3,
+                    "label": "The working",
+                    "group": "primary",
+                    "x": 125,
+                    "y": 216
+                },
+                {
+                    "id": 4,
+                    "label": "The working of a greedy\nalgorithm involves\nstarting from an initial\nstate, making the locally\noptimal choice at each\nstep, and continuing this\nprocess until the\nsolution is complete.",
+                    "group": "description",
+                    "x": 225,
+                    "y": 389
+                },
+                {
+                    "id": 5,
+                    "label": "The solution",
+                    "group": "primary",
+                    "x": -124,
+                    "y": 216
+                },
+                {
+                    "id": 6,
+                    "label": "If the problem does not\nmeet the required\nconditions of the greedy\nchoice property and\noptimal substructure, the\nsolution may be incorrect\nor suboptimal.",
+                    "group": "description",
+                    "x": -224,
+                    "y": 389
+                },
+                {
+                    "id": 7,
+                    "label": "Activity selection",
+                    "group": "primary",
+                    "x": -250,
+                    "y": 3
+                },
+                {
+                    "id": 8,
+                    "label": "Some common applications\ninclude the fractional\nknapsack problem,\nactivity selection,\nHuffman coding,\nDijkstra\u2019s shortest path\nalgorithm, and algorithms\nfor finding minimum\nspanning trees like\nPrim\u2019s and Kruskal\u2019s.",
+                    "group": "description",
+                    "x": -450,
+                    "y": 5
+                },
+                {
+                    "id": 9,
+                    "label": "Which",
+                    "group": "primary",
+                    "x": -125,
+                    "y": -216
+                },
+                {
+                    "id": 10,
+                    "label": "It does not revise\nprevious decisions, which\nmakes it faster and\nsimpler to implement.",
+                    "group": "description",
+                    "x": -225,
+                    "y": -389
+                },
+                {
+                    "id": 11,
+                    "label": "The option",
+                    "group": "primary",
+                    "x": 124,
+                    "y": -216
+                },
+                {
+                    "id": 12,
+                    "label": "The core idea is to\nchoose the option that\ngives the most immediate\nbenefit without worrying\nabout future\nconsequences.",
+                    "group": "description",
+                    "x": 224,
+                    "y": -389
+                }
+            ],
+            "edges": [
+                {
+                    "from": 0,
+                    "to": 1
+                },
+                {
+                    "from": 1,
+                    "to": 2
+                },
+                {
+                    "from": 0,
+                    "to": 3
+                },
+                {
+                    "from": 3,
+                    "to": 4
+                },
+                {
+                    "from": 0,
+                    "to": 5
+                },
+                {
+                    "from": 5,
+                    "to": 6
+                },
+                {
+                    "from": 0,
+                    "to": 7
+                },
+                {
+                    "from": 7,
+                    "to": 8
+                },
+                {
+                    "from": 0,
+                    "to": 9
+                },
+                {
+                    "from": 9,
+                    "to": 10
+                },
+                {
+                    "from": 0,
+                    "to": 11
+                },
+                {
+                    "from": 11,
+                    "to": 12
+                }
+            ]
+        }
     }
 ]
